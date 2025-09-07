@@ -1,0 +1,40 @@
+/* styles.css */
+
+.box1, .box2, .box3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    white-space: no-wrap;
+    color: #000; /* text dark for contrast on light bg */
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+    
+  }
+  
+  /* individual colors */
+  .box1 {
+    background-color: #f4e1ff; /* light lavender */
+  }
+  
+  .box2 {
+    background-color: #d6f5ff; /* light blue */
+  }
+  
+  .box3 {
+    background-color: #fff6d6; /* light yellow */
+  }
+  
+  /* hover effect */
+  .box1:hover, .box2:hover, .box3:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2);
+  }
+  .timeline-text{
+    text-align: center;
+  }
